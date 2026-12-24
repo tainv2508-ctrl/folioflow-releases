@@ -23,8 +23,9 @@
 ### 3. 1-Click Automation Workflows
 - Chain multiple steps (`Merge → Stamp & Bates → Compress → AES-256 Protect → Smart Rename`) into reusable 1-click pipelines for monthly invoices, client contracts, tax packets, and HR dossiers.
 
-### 4. Ergonomic Interface
+### 4. Ergonomic Interface & Built-in Auto-Updater
 - Bilingual **English & Vietnamese** (`EN / VI`) UI, **Light / Dark / System** themes, and **85%–130% UI font scaling** (`Ctrl +` / `Ctrl -` / `Ctrl 0`).
+- **Built-in Official Auto-Updater:** Automatically checks for new releases on startup, displays Release Notes before updating, verifies SHA-256 package integrity, and lets users postpone updates for **3 days, 7 days, 1 month, or 6 months**.
 
 ---
 
@@ -34,9 +35,9 @@ Download the latest release from the **[Releases](../../releases)** page:
 
 | Package | Description |
 | :--- | :--- |
-| **`FolioFlow_1.2.0_x64-setup.exe`** | Recommended standard Windows installer (quick setup, Start Menu shortcut). |
-| **`FolioFlow_1.2.0_x64_en-US.msi`** | Enterprise MSI package for IT / Group Policy (GPO) deployment. |
-| **`FolioFlow_1.2.0_Portable.exe`** | Standalone single-file executable — run directly without installing. |
+| **`FolioFlow_1.3.0_x64-setup.exe`** | Recommended standard Windows installer (quick setup, Start Menu shortcut). |
+| **`FolioFlow_1.3.0_x64_en-US.msi`** | Enterprise MSI package for IT / Group Policy (GPO) deployment. |
+| **`FolioFlow_1.3.0_Portable.exe`** | Standalone single-file executable — run directly without installing. |
 
 ---
 
