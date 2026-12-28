@@ -57,7 +57,6 @@
     .nav-links { display: flex; align-items: center; gap: 22px; font-size: 14px; font-weight: 600; }
     .nav-links a { color: var(--muted); }
     .nav-links a:hover { color: var(--text); text-decoration: none; }
-    .nav-actions { display: flex; align-items: center; gap: 8px; }
 
     /* BUTTONS */
     .btn {
@@ -113,96 +112,14 @@
       background: rgba(15, 23, 42, 0.82); border: 1px solid var(--border);
     }
 
-    /* INTERACTIVE HERO MOCKUP */
+    /* REAL HERO SCREENSHOT FRAME (matching PC Care Pro) */
     .hero-frame {
       border-radius: 18px; overflow: hidden;
       border: 1.5px solid rgba(56, 189, 248, 0.38);
       box-shadow: 0 24px 70px rgba(2, 6, 23, 0.85), 0 0 42px rgba(14, 165, 233, 0.16);
-      background: #0b1222;
-      text-align: left;
+      background: var(--bg-card);
     }
-    .win-bar {
-      display: flex; align-items: center; justify-content: space-between;
-      padding: 10px 16px;
-      background: #0f172a; border-bottom: 1px solid var(--border);
-      font-size: 12px; color: var(--muted);
-    }
-    .win-dots { display: flex; gap: 6px; }
-    .win-dots i { width: 10px; height: 10px; border-radius: 99px; display: block; }
-    .demo-tabs {
-      display: flex; gap: 6px; flex-wrap: wrap;
-      padding: 10px 14px; background: rgba(15, 23, 42, 0.75);
-      border-bottom: 1px solid var(--border);
-    }
-    .demo-tab {
-      background: rgba(30, 41, 59, 0.65); color: #cbd5e1;
-      border: 1px solid var(--border); border-radius: 9px;
-      padding: 7px 13px; font-size: 12.5px; font-weight: 700; cursor: pointer;
-      transition: all 0.15s ease;
-    }
-    .demo-tab.active {
-      background: linear-gradient(135deg, #0ea5e9, #3b82f6);
-      color: #ffffff; border-color: transparent;
-      box-shadow: 0 4px 14px rgba(14, 165, 233, 0.35);
-    }
-    .demo-stage {
-      padding: 20px; min-height: 315px;
-      display: grid; grid-template-columns: 215px 1fr; gap: 18px;
-      background: linear-gradient(180deg, #0b1222, #0f172a);
-    }
-    .mock-side {
-      background: rgba(15, 23, 42, 0.9); border: 1px solid var(--border);
-      border-radius: 12px; padding: 12px; font-size: 12px;
-      display: flex; flex-direction: column; gap: 5px;
-    }
-    .mock-side-sec {
-      font-size: 10px; font-weight: 800; letter-spacing: 0.06em;
-      color: #64748b; text-transform: uppercase; margin: 8px 6px 2px;
-    }
-    .mock-item {
-      padding: 6px 9px; border-radius: 7px; color: #cbd5e1;
-      display: flex; align-items: center; justify-content: space-between;
-      font-weight: 600;
-    }
-    .mock-item.on {
-      background: rgba(56, 189, 248, 0.16); color: #7dd3fc;
-      border: 1px solid rgba(56, 189, 248, 0.32);
-    }
-    .mock-panel { display: none; }
-    .mock-panel.active { display: block; }
-    .mock-table {
-      width: 100%; border-collapse: collapse; font-size: 12.5px;
-      background: rgba(15, 23, 42, 0.85); border: 1px solid var(--border);
-      border-radius: 10px; overflow: hidden;
-    }
-    .mock-table th {
-      background: #1e3a8a; color: #ffffff; text-align: left;
-      padding: 8px 10px; font-size: 11.5px; font-weight: 700;
-    }
-    .mock-table td {
-      padding: 8px 10px; border-top: 1px solid rgba(148, 163, 184, 0.12);
-      color: #e2e8f0;
-    }
-    .mock-table tr:nth-child(even) td { background: rgba(30, 41, 59, 0.45); }
-    .num-cell { font-family: Consolas, ui-monospace, monospace; color: #4ade80; font-weight: 700; text-align: right; }
-    .code-cell { font-family: Consolas, ui-monospace, monospace; color: #7dd3fc; }
-    .pill-ok {
-      display: inline-block; font-size: 11px; font-weight: 700;
-      padding: 2px 8px; border-radius: 99px;
-      background: rgba(34, 197, 94, 0.16); color: #4ade80;
-    }
-    .pipe-step {
-      display: flex; align-items: center; gap: 12px;
-      padding: 10px 13px; border-radius: 10px;
-      background: rgba(30, 41, 59, 0.65); border: 1px solid var(--border);
-      margin-bottom: 8px; font-size: 13px;
-    }
-    .pipe-num {
-      width: 24px; height: 24px; border-radius: 7px;
-      background: rgba(56, 189, 248, 0.18); color: #38bdf8;
-      display: flex; align-items: center; justify-content: center;
-      font-weight: 800; font-size: 12px; flex-shrink: 0;
-    }
+    .hero-frame img { width: 100%; display: block; cursor: zoom-in; }
 
     /* OFFICIAL NOTICE */
     .official-bar {
@@ -218,31 +135,25 @@
     .sec-head h2 { font-size: clamp(24px, 3.5vw, 34px); font-weight: 800; margin-bottom: 10px; }
     .sec-head p { color: var(--muted); font-size: 15px; }
 
-    /* GRIDS & CARDS */
+    /* GRIDS & SCREENSHOT SHOWCASE 2x2 */
     .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
     .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
     .card {
       background: var(--bg-card); border: 1px solid var(--border);
-      border-radius: 16px; padding: 22px;
+      border-radius: 16px; padding: 20px;
     }
-    .feat-card { display: flex; flex-direction: column; gap: 12px; }
-    .feat-icon {
-      width: 44px; height: 44px; border-radius: 12px;
-      display: flex; align-items: center; justify-content: center;
-      font-size: 22px;
-      background: rgba(56, 189, 248, 0.14); border: 1px solid rgba(56, 189, 248, 0.32);
+    .shot-card { padding: 14px; display: flex; flex-direction: column; gap: 12px; }
+    .shot-card img {
+      width: 100%; border-radius: 10px; border: 1px solid var(--border);
+      display: block; cursor: zoom-in; transition: transform 0.18s ease;
     }
-    .feat-card h3 { font-size: 17px; font-weight: 800; color: var(--text); }
-    .feat-card p { font-size: 13.8px; color: var(--muted); }
-    .feat-bullets {
-      list-style: none; font-size: 13px; color: #cbd5e1;
-      display: flex; flex-direction: column; gap: 5px; margin-top: 2px;
-    }
-    .feat-bullets li::before { content: "• "; color: var(--primary); font-weight: 800; }
+    .shot-card img:hover { transform: scale(1.01); }
+    .shot-card h3 { font-size: 16.5px; font-weight: 800; color: var(--text); margin-bottom: 4px; }
+    .shot-card p { font-size: 13.5px; color: var(--muted); }
 
     .tag {
       display: inline-block; font-size: 11px; font-weight: 800; padding: 2px 9px;
-      border-radius: 99px; width: fit-content;
+      border-radius: 99px; margin-bottom: 6px; width: fit-content;
     }
     .tag-free { background: rgba(34, 197, 94, 0.16); color: #4ade80; border: 1px solid rgba(34, 197, 94, 0.35); }
     .tag-pro { background: rgba(56, 189, 248, 0.16); color: #7dd3fc; border: 1px solid rgba(56, 189, 248, 0.35); }
@@ -275,18 +186,16 @@
       font-size: 13.5px; color: #fef3c7;
     }
 
-    /* PRICING */
-    .price-card { display: flex; flex-direction: column; justify-content: space-between; gap: 18px; }
-    .price-card.featured {
+    /* LICENSE / CONTACT (NO PRICE TABLE, NO QR) */
+    .license-card { display: flex; flex-direction: column; justify-content: space-between; gap: 16px; }
+    .license-card.featured {
       border: 2px solid var(--primary);
       background: linear-gradient(180deg, rgba(14, 165, 233, 0.12), rgba(15, 23, 42, 0.95));
       box-shadow: 0 14px 40px rgba(14, 165, 233, 0.18);
     }
-    .price-val { font-size: 28px; font-weight: 800; color: var(--primary); margin: 6px 0; }
-    .price-val small { font-size: 13px; color: var(--muted); font-weight: 600; }
-    .price-list {
+    .license-list {
       list-style: none; font-size: 13.5px; color: #e2e8f0;
-      display: flex; flex-direction: column; gap: 8px; margin-top: 12px;
+      display: flex; flex-direction: column; gap: 8px; margin-top: 10px;
     }
     .steps-bar {
       margin-top: 22px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px;
@@ -311,10 +220,17 @@
       text-align: center; color: var(--muted); font-size: 13px;
     }
 
+    /* LIGHTBOX */
+    #lightbox {
+      display: none; position: fixed; inset: 0; z-index: 100;
+      background: rgba(2, 6, 23, 0.92); align-items: center; justify-content: center;
+      padding: 20px; cursor: zoom-out;
+    }
+    #lightbox.show { display: flex; }
+    #lightbox img { max-width: 96vw; max-height: 92vh; border-radius: 12px; border: 1px solid var(--border); }
+
     @media (max-width: 860px) {
       .grid-2, .grid-3, .steps-bar { grid-template-columns: 1fr; }
-      .demo-stage { grid-template-columns: 1fr; }
-      .mock-side { display: none; }
       .nav-links { display: none; }
     }
   </style>
@@ -328,193 +244,43 @@
         <span class="ver-pill">v2.0.0</span>
       </div>
       <div class="nav-links">
-        <a href="#features">Tính năng nổi bật</a>
+        <a href="#features">Tính năng thực tế</a>
         <a href="#modules">6 Nhóm Công Cụ</a>
         <a href="#download">Tải &amp; SHA-256</a>
-        <a href="#pricing">Bản Quyền Pro &amp; SME</a>
+        <a href="#licensing">Bản Quyền &amp; Hỗ Trợ</a>
         <a href="#faq">Hỏi đáp</a>
       </div>
-      <div class="nav-actions">
-        <a class="btn btn-primary btn-sm" href="https://github.com/tainv2508-ctrl/folioflow-releases/releases/latest/download/FolioFlow_2.0.0_x64-setup.exe">
-          ⬇ Tải Miễn Phí
-        </a>
-      </div>
+      <a class="btn btn-primary btn-sm" href="https://github.com/tainv2508-ctrl/folioflow-releases/releases/latest/download/FolioFlow_2.0.0_x64-setup.exe">
+        ⬇ Tải Miễn Phí
+      </a>
     </div>
   </nav>
 
   <header class="hero">
     <div class="container">
-      <div class="hero-eyebrow">⚡ PHẦN MỀM XỬ LÝ PDF &amp; CHỨNG TỪ HÀNG LOẠT • Chạy trực tiếp trên Windows 10/11 • Bảo mật tài liệu tuyệt đối</div>
+      <div class="hero-eyebrow">⚡ TRẠM XỬ LÝ PDF &amp; CHỨNG TỪ HÀNG LOẠT • Chạy trực tiếp trên Windows 10/11 • Bảo mật tài liệu tuyệt đối</div>
       <h1>Xử Lý Hàng Trăm File PDF, <span>OCR Xuất Excel</span> &amp; Ký Số PKCS#7 Chỉ Với 1 Click</h1>
       <p class="lead">
-        Thay thế Adobe Acrobat đắt đỏ (~$20/tháng) và loại bỏ hoàn toàn rủi ro lộ hợp đồng, hóa đơn khi tải lên các web xử lý PDF miễn phí.
+        Thay thế Adobe Acrobat đắt đỏ và loại bỏ hoàn toàn rủi ro lộ hợp đồng, hóa đơn khi tải lên các web xử lý PDF miễn phí.
         FolioFlow giúp <b>Kế toán, Pháp lý, Nhân sự &amp; Văn phòng</b> tự động đổi tên hàng trăm hóa đơn, trích xuất sao kê sang Excel <code>.xlsx</code>, ký số USB Token và chạy quy trình 1-Click ngay trên máy tính Windows.
       </p>
       <div class="hero-actions">
         <a class="btn btn-primary" href="https://github.com/tainv2508-ctrl/folioflow-releases/releases/latest/download/FolioFlow_2.0.0_x64-setup.exe">
           ⬇ Tải FolioFlow v2.0.0 (4.71 MB • Dùng Thử Miễn Phí)
         </a>
-        <a class="btn btn-outline" href="#pricing">
-          💎 Xem Gói Pro &amp; Doanh Nghiệp SME
+        <a class="btn btn-outline" href="#licensing">
+          💬 Liên Hệ Cấp Bản Quyền &amp; Tư Vấn SME
         </a>
       </div>
       <div class="trust-pills">
         <span>✅ Bản Free dùng vĩnh viễn (tối đa 5 file/lần)</span>
         <span>✅ Tài liệu giữ kín 100% trên máy tính</span>
-        <span>✅ Hỗ trợ Tiếng Việt &amp; English</span>
+        <span>✅ Song ngữ Tiếng Việt &amp; English</span>
         <span>✅ Auto-Update GitHub CDN + SHA-256</span>
       </div>
 
-      <!-- INTERACTIVE WORKSTATION PREVIEW -->
       <div class="hero-frame">
-        <div class="win-bar">
-          <div class="win-dots">
-            <i style="background:#ef4444;"></i>
-            <i style="background:#f59e0b;"></i>
-            <i style="background:#22c55e;"></i>
-          </div>
-          <div><b>FolioFlow v2.0.0</b> — PDF Workstation &amp; Batch Automation</div>
-          <div style="font-family:Consolas,monospace;color:#4ade80;">Rust Native Core</div>
-        </div>
-
-        <div class="demo-tabs">
-          <button class="demo-tab active" onclick="showDemo('ocr', this)">📊 OCR &amp; Xuất Excel (.xlsx)</button>
-          <button class="demo-tab" onclick="showDemo('rename', this)">✏️ Đổi Tên Thông Minh</button>
-          <button class="demo-tab" onclick="showDemo('sign', this)">✍️ Thư Viện Chữ Ký &amp; Ký Số PKCS#7</button>
-          <button class="demo-tab" onclick="showDemo('workflow', this)">⚙️ Quy Trình 1-Click (Workflows)</button>
-        </div>
-
-        <div class="demo-stage">
-          <div class="mock-side">
-            <div class="mock-side-sec">PDF STUDIO</div>
-            <div class="mock-item"><span>Quản lý trang</span></div>
-            <div class="mock-item"><span>Gộp PDF &amp; Ảnh</span></div>
-            <div class="mock-item"><span>Tách &amp; Nén PDF</span></div>
-            <div class="mock-side-sec">TỰ ĐỘNG HÓA HÀNG LOẠT</div>
-            <div class="mock-item" id="side-rename"><span>Đổi tên thông minh</span><span style="font-size:10px;color:#fbbf24;">PRO</span></div>
-            <div class="mock-item on" id="side-ocr"><span>OCR &amp; Xuất Excel</span><span style="font-size:10px;color:#fbbf24;">PRO</span></div>
-            <div class="mock-item"><span>Đóng dấu &amp; Bates</span><span style="font-size:10px;color:#fbbf24;">PRO</span></div>
-            <div class="mock-item" id="side-sign"><span>Ký &amp; Ký số PDF</span><span style="font-size:10px;color:#fbbf24;">PRO</span></div>
-            <div class="mock-item"><span>Bảo mật AES-256</span></div>
-            <div class="mock-side-sec">QUY TRÌNH TỰ ĐỘNG</div>
-            <div class="mock-item" id="side-workflow"><span>Quy trình mẫu</span><span style="font-size:10px;color:#fbbf24;">PRO</span></div>
-          </div>
-
-          <div>
-            <!-- DEMO 1: OCR TO EXCEL -->
-            <div class="mock-panel active" id="demo-ocr">
-              <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:12px;">
-                <div>
-                  <span class="tag tag-new">MỚI TRÊN v2.0.0</span>
-                  <div style="font-weight:800;font-size:15px;margin-top:4px;">Trích xuất Hóa đơn / Sao kê Ngân hàng sang Excel thật (.xlsx)</div>
-                </div>
-                <span class="pill-ok">Hybrid PDF 100% + OCR Việt/Anh</span>
-              </div>
-              <table class="mock-table">
-                <thead>
-                  <tr>
-                    <th>Ngày giao dịch</th>
-                    <th>Mã số thuế (giữ số 0)</th>
-                    <th>Nội dung chứng từ</th>
-                    <th style="text-align:right;">Số tiền (Ô Số Excel)</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr>
-                    <td>24/12/2026</td>
-                    <td class="code-cell">0312456789</td>
-                    <td>Thanh toán hóa đơn GTGT #0001842</td>
-                    <td class="num-cell">15,400,000</td>
-                  </tr>
-                  <tr>
-                    <td>25/12/2026</td>
-                    <td class="code-cell">0100109106</td>
-                    <td>Phí gia hạn chữ ký số USB Token 3 năm</td>
-                    <td class="num-cell">2,850,000</td>
-                  </tr>
-                  <tr>
-                    <td>25/12/2026</td>
-                    <td class="code-cell">0309876543</td>
-                    <td>Dịch vụ kế toán &amp; báo cáo thuế Q4/2026</td>
-                    <td class="num-cell">8,500,000</td>
-                  </tr>
-                </tbody>
-              </table>
-              <div style="margin-top:10px;font-size:12px;color:#94a3b8;">
-                ✓ Chỉnh sửa trực tiếp từng ô trước khi xuất &nbsp;·&nbsp; ✓ Copy TSV dán thẳng Ctrl+V vào Excel &nbsp;·&nbsp; ✓ Tự căn cột &amp; cố định dòng tiêu đề
-              </div>
-            </div>
-
-            <!-- DEMO 2: SMART RENAME -->
-            <div class="mock-panel" id="demo-rename">
-              <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:12px;">
-                <div style="font-weight:800;font-size:15px;">Đổi tên hàng trăm hóa đơn theo nội dung bên trong (PDF điện tử &amp; Scan OCR)</div>
-                <span class="pill-ok">Hoàn tác 1-Click Undo</span>
-              </div>
-              <table class="mock-table">
-                <thead>
-                  <tr>
-                    <th>Tên file gốc lộn xộn</th>
-                    <th>Tên mới tự trích xuất (Xem trước)</th>
-                    <th>Trạng thái</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr>
-                    <td style="color:#94a3b8;">scan_20261224_001.pdf</td>
-                    <td class="code-cell">2026-12-24_HD001842_CongTyABC.pdf</td>
-                    <td><span class="pill-ok">✓ Sẵn sàng</span></td>
-                  </tr>
-                  <tr>
-                    <td style="color:#94a3b8;">IMG_invoice_8821.pdf</td>
-                    <td class="code-cell">2026-12-24_HD001843_VietLaw.pdf</td>
-                    <td><span class="pill-ok">✓ OCR Scan</span></td>
-                  </tr>
-                  <tr>
-                    <td style="color:#94a3b8;">hopdong_final_v2.pdf</td>
-                    <td class="code-cell">2026-12-25_HDLD_NguyenVanA.pdf</td>
-                    <td><span class="pill-ok">✓ Sẵn sàng</span></td>
-                  </tr>
-                </tbody>
-              </table>
-              <div style="margin-top:10px;font-size:12px;color:#94a3b8;">
-                ✓ Khoanh vùng trực quan trên 1 file mẫu &nbsp;·&nbsp; ✓ Bắt theo Từ khóa neo / Regex &nbsp;·&nbsp; ✓ Tự xử lý trùng tên &amp; ký tự cấm Windows
-              </div>
-            </div>
-
-            <!-- DEMO 3: SIGN & PKCS#7 -->
-            <div class="mock-panel" id="demo-sign">
-              <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:12px;">
-                <div style="font-weight:800;font-size:15px;">Thư viện Chữ ký Mẫu &amp; Ký Số Mật Mã PKCS#7 Chuẩn Adobe Acrobat</div>
-                <span class="pill-ok">USB Token &amp; .PFX SHA-256</span>
-              </div>
-              <div class="pipe-step">
-                <div class="pipe-num">⭐</div>
-                <div><b>Chữ ký Mặc định tự nạp sẵn:</b> Lưu nhiều mẫu (Chữ ký Giám đốc, Chữ ký nháy, Con dấu đỏ tách nền trắng trong suốt) — mở lên là ký ngay 0 giây vẽ lại.</div>
-              </div>
-              <div class="pipe-step">
-                <div class="pipe-num">🔐</div>
-                <div><b>Ký số pháp lý PKCS#7 (adbe.pkcs7.detached):</b> Kết nối trực tiếp Windows Certificate Store / USB Token (Viettel-CA, VNPT-CA, BKAV-CA...) hoặc file <code>.PFX / .P12</code>, chống chỉnh sửa nội dung.</div>
-              </div>
-              <div class="pipe-step">
-                <div class="pipe-num">📏</div>
-                <div><b>Kéo thả trực quan theo kích thước thật (mm / inch):</b> Căn chuẩn vị trí khung ký &amp; chú thích Tiếng Việt có dấu trên 1 hoặc hàng trăm hợp đồng cùng lúc.</div>
-              </div>
-            </div>
-
-            <!-- DEMO 4: WORKFLOWS -->
-            <div class="mock-panel" id="demo-workflow">
-              <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:12px;">
-                <div style="font-weight:800;font-size:15px;">Quy Trình Mẫu 1-Click — Chạy dây chuyền tự động toàn bộ chứng từ</div>
-                <span class="pill-ok">Kế toán · Pháp lý · Thuế · HR</span>
-              </div>
-              <div class="pipe-step"><div class="pipe-num">1</div><div><b>Gộp PDF &amp; Ảnh chụp:</b> Chuẩn hóa khổ A4 / US Letter + Tự tạo mục lục (Bookmarks)</div></div>
-              <div class="pipe-step"><div class="pipe-num">2</div><div><b>Đóng dấu Tiếng Việt &amp; Số Bates:</b> "BẢO MẬT — SAO Y BẢN CHÍNH" + đánh mã <code>INV-0001...</code></div></div>
-              <div class="pipe-step"><div class="pipe-num">3</div><div><b>Chèn Chữ ký / Con dấu Mặc định:</b> Tự động ký cuối trang toàn bộ hợp đồng</div></div>
-              <div class="pipe-step"><div class="pipe-num">4</div><div><b>Nén gọn &lt; 5MB &amp; Khóa AES-256:</b> Cấm Copy/Sửa + Xuất file &amp; Mở ngay 1-Click</div></div>
-            </div>
-          </div>
-        </div>
+        <img src="assets/hero-dashboard.jpg" alt="Giao diện chính phần mềm FolioFlow v2.0.0 trên Windows" onclick="openLightbox(this.src)" />
       </div>
 
       <div class="official-bar">
@@ -528,64 +294,44 @@
   <section id="features">
     <div class="container">
       <div class="sec-head">
-        <h2>Thiết kế riêng cho nỗi đau thực tế của Kế toán, Pháp lý &amp; Văn phòng</h2>
-        <p>Tốc độ lõi Rust siêu nhanh, dung lượng cài đặt gọn nhẹ chỉ 4.71 MB, mọi hợp đồng và bảng lương luôn nằm an toàn trên máy tính của bạn.</p>
+        <h2>Ảnh chụp thực tế các tính năng ăn tiền trên FolioFlow v2.0.0</h2>
+        <p>Bấm trực tiếp vào bất kỳ ảnh chụp giao diện nào bên dưới để phóng to xem chi tiết. Toàn bộ lõi xử lý viết bằng Rust gốc, chạy mượt mà trên Windows 10/11.</p>
       </div>
       <div class="grid-2">
-        <div class="card feat-card">
-          <div style="display:flex;align-items:center;justify-content:space-between;">
-            <div class="feat-icon">📊</div>
+        <div class="card shot-card">
+          <img src="assets/feature-ocr-excel.jpg" alt="Tính năng OCR &amp; Xuất bảng sang Excel trên FolioFlow v2.0.0" onclick="openLightbox(this.src)" loading="lazy" />
+          <div>
             <span class="tag tag-new">MỚI TRÊN v2.0.0</span>
+            <h3>OCR &amp; Trích Xuất Bảng Hóa Đơn / Sao Kê Sang Excel (.xlsx)</h3>
+            <p>Đọc trực tiếp PDF điện tử chuẩn xác 100% và tự chạy OCR cục bộ Tiếng Việt + Tiếng Anh cho bản scan/ảnh chụp. Hỗ trợ khoanh vùng bảng, thả vạch chia cột, chỉnh sửa từng ô trực tiếp trước khi xuất và tự định dạng ô Số/Tiền tệ để bấm <code>=SUM()</code> ngay (bảo vệ Mã số thuế bắt đầu bằng <code>0</code>).</p>
           </div>
-          <h3>OCR &amp; Trích Xuất Bảng Sang Excel Thật (.xlsx)</h3>
-          <p>Chuyển hàng loạt hóa đơn GTGT, sao kê ngân hàng và tài liệu scan (PDF / JPG / PNG) thành file Excel chuẩn số không cần cài Microsoft Excel.</p>
-          <ul class="feat-bullets">
-            <li>Lõi Hybrid: PDF điện tử chuẩn 100%, bản scan tự chạy OCR Việt + Anh (<code>eng+vie</code>)</li>
-            <li>Khoanh vùng bảng, thả vạch chia cột thủ công &amp; sửa trực tiếp từng ô trước khi xuất</li>
-            <li>Tự định dạng ô Số/Tiền tệ để bấm <code>=SUM()</code> ngay, bảo vệ Mã số thuế bắt đầu bằng <code>0</code></li>
-          </ul>
         </div>
 
-        <div class="card feat-card">
-          <div style="display:flex;align-items:center;justify-content:space-between;">
-            <div class="feat-icon">✏️</div>
-            <span class="tag tag-pro">ĂN TIỀN NHẤT</span>
+        <div class="card shot-card">
+          <img src="assets/feature-smart-rename.jpg" alt="Tính năng Đổi tên hàng loạt thông minh trên FolioFlow v2.0.0" onclick="openLightbox(this.src)" loading="lazy" />
+          <div>
+            <span class="tag tag-pro">TIẾT KIỆM HÀNG GIỜ</span>
+            <h3>Đổi Tên Hàng Loạt Thông Minh + Khoanh Vùng &amp; Hoàn Tác 1-Click</h3>
+            <p>Đọc số hóa đơn, tên khách hàng hoặc ngày lập ngay bên trong từng file PDF (hỗ trợ cả PDF scan qua OCR) bằng Khoanh vùng trực quan, Từ khóa neo hoặc Regex. Luôn có bảng Xem trước <b>Tên cũ → Tên mới</b> và nút <b>Hoàn tác 1-Click</b> an toàn.</p>
           </div>
-          <h3>Đổi Tên Hàng Loạt Thông Minh + Hoàn Tác 1-Click</h3>
-          <p>Đọc số hóa đơn, tên khách hàng hoặc ngày tháng ngay bên trong từng file PDF (kể cả bản scan qua OCR) để tự đặt tên lại hàng trăm chứng từ trong vài giây.</p>
-          <ul class="feat-bullets">
-            <li>Khoanh vùng trực quan trên 1 file mẫu hoặc bắt theo Từ khóa neo / Regex</li>
-            <li>Bảng xem trước <b>Tên cũ → Tên mới</b> rõ ràng, tự lọc ký tự cấm &amp; tránh trùng tên</li>
-            <li><b>Hoàn tác 1-Click (Undo)</b> khôi phục nguyên trạng nếu muốn đổi lại mẫu tên</li>
-          </ul>
         </div>
 
-        <div class="card feat-card">
-          <div style="display:flex;align-items:center;justify-content:space-between;">
-            <div class="feat-icon">✍️</div>
-            <span class="tag tag-pro">CHUẨN PHÁP LÝ</span>
+        <div class="card shot-card">
+          <img src="assets/feature-sign.jpg" alt="Tính năng Thư viện chữ ký mẫu &amp; Ký số PKCS#7 trên FolioFlow v2.0.0" onclick="openLightbox(this.src)" loading="lazy" />
+          <div>
+            <span class="tag tag-pro">CHUẨN PHÁP LÝ PKCS#7</span>
+            <h3>Thư Viện Chữ Ký Mẫu, Con Dấu &amp; Ký Số USB Token / .PFX</h3>
+            <p>Khung vẽ chữ ký độ phân giải cao hỗ trợ lưu nhiều mẫu &amp; đặt <b>Chữ ký Mặc định ⭐</b> tự nạp sẵn. Tách bạch chế độ Ký số mật mã <b>PKCS#7 SHA-256</b> dùng trực tiếp USB Token (Viettel-CA, VNPT-CA, BKAV-CA...) hoặc file <code>.PFX</code> xác thực hợp lệ trên Adobe Acrobat.</p>
           </div>
-          <h3>Thư Viện Chữ Ký Mẫu &amp; Ký Số PKCS#7 (USB Token / .PFX)</h3>
-          <p>Từ ký nháy, đóng con dấu đỏ tách nền trắng đến ký số mật mã chuẩn SHA-256 xác thực được trực tiếp trên Adobe Acrobat.</p>
-          <ul class="feat-bullets">
-            <li>Khung vẽ chữ ký độ phân giải cao, lưu nhiều mẫu &amp; đặt <b>Chữ ký Mặc định ⭐</b></li>
-            <li>Hỗ trợ USB Token (Viettel-CA, VNPT-CA, BKAV-CA...) &amp; chứng thư <code>.PFX / .P12</code></li>
-            <li>Hỗ trợ đầy đủ Tiếng Việt có dấu cho dòng chú thích dưới chữ ký</li>
-          </ul>
         </div>
 
-        <div class="card feat-card">
-          <div style="display:flex;align-items:center;justify-content:space-between;">
-            <div class="feat-icon">⚙️</div>
+        <div class="card shot-card">
+          <img src="assets/feature-workflows.jpg" alt="Tính năng Quy trình mẫu 1-Click Workflows trên FolioFlow v2.0.0" onclick="openLightbox(this.src)" loading="lazy" />
+          <div>
             <span class="tag tag-free">TỰ ĐỘNG HÓA 1-CLICK</span>
+            <h3>Quy Trình Mẫu 1-Click (Workflows) &amp; Đóng Dấu Tiếng Việt</h3>
+            <p>Ghép tối đa 6 bước thành 1 dây chuyền tái sử dụng cho Kế toán, Pháp lý, Thuế &amp; HR: <b>Gộp A4 → Đóng dấu Tiếng Việt có dấu &amp; Bates → Ký tay/Con dấu mặc định → Nén gọn &lt; 5MB → Khóa AES-256 → Đổi tên</b> — chạy gọn toàn bộ chỉ với 1 lần bấm.</p>
           </div>
-          <h3>Quy Trình Mẫu 1-Click, Đóng Dấu Tiếng Việt &amp; AES-256</h3>
-          <p>Ghép nhiều bước thành 1 dây chuyền tái sử dụng hàng tuần/tháng: Gộp → Đóng dấu &amp; Bates → Ký &amp; Con dấu → Nén → Khóa AES-256 → Đổi tên.</p>
-          <ul class="feat-bullets">
-            <li>Đóng dấu Watermark Tiếng Việt có dấu sắc nét (<i>"BẢO MẬT — SAO Y BẢN CHÍNH"</i>)</li>
-            <li>Đánh số hồ sơ pháp lý liên tục Bates (<code>CASE-0001, CASE-0002...</code>)</li>
-            <li>Mã hóa PDF 2.0 AES-256 cấm Copy/In/Sửa hoặc mở khóa hàng loạt</li>
-          </ul>
         </div>
       </div>
     </div>
@@ -594,7 +340,7 @@
   <section id="modules" style="padding-top:16px;">
     <div class="container">
       <div class="sec-head">
-        <h2>Trọn bộ 6 Nhóm Công Cụ trong 1 bộ cài gọn nhẹ 4.71 MB</h2>
+        <h2>Trọn bộ 6 Nhóm Công Cụ trong một bộ cài gọn nhẹ 4.71 MB</h2>
         <p>Giao diện song ngữ Anh / Việt, tùy chỉnh cỡ chữ 85%–130% (Ctrl +/-/0), chế độ Sáng/Tối và hướng dẫn chi tiết từng công cụ ngay trong phần mềm.</p>
       </div>
       <div class="grid-3">
@@ -708,69 +454,49 @@
     </div>
   </section>
 
-  <section id="pricing" style="padding-top:16px;">
+  <section id="licensing" style="padding-top:16px;">
     <div class="container">
       <div class="sec-head">
-        <h2>Gói Sử Dụng Linh Hoạt — Miễn Phí Dùng Thử, Nâng Cấp Pro &amp; SME</h2>
-        <p>Tải về trải nghiệm đầy đủ mọi tính năng trước khi quyết định. Bản quyền khóa mã máy (HWID) bằng chữ ký mật mã Ed25519 an toàn tuyệt đối.</p>
+        <h2>Bản Quyền Linh Hoạt &amp; Hỗ Trợ Triển Khai</h2>
+        <p>Tải về trải nghiệm miễn phí mọi tính năng ngay trên máy bạn. Khi cần xử lý không giới hạn số lượng file hoặc triển khai cho văn phòng SME, hãy nhắn trực tiếp để được cấp mã bản quyền nhanh chóng.</p>
       </div>
-      <div class="grid-3">
-        <div class="card price-card">
+      <div class="grid-2">
+        <div class="card license-card featured">
           <div>
-            <span class="tag tag-free">MIỄN PHÍ TRỌN ĐỜI</span>
-            <h3 style="margin-top:8px;font-size:19px;">Bản Miễn Phí (Free)</h3>
-            <div class="price-val">0đ <small>/ không giới hạn ngày</small></div>
-            <ul class="price-list">
-              <li>✅ Trọn bộ PDF Studio (Quản lý trang, Gộp, Tách, Nén)</li>
-              <li>✅ Xem trước toàn bộ mọi công cụ Pro (OCR, Đổi tên, Ký số)</li>
-              <li>✅ Chạy Batch hàng loạt tối đa <b>5 file / lần</b></li>
-              <li>✅ Không gắn watermark quảng cáo lên file xuất</li>
+            <span class="tag tag-pro">👤 BẢN QUYỀN CÁ NHÂN &amp; DOANH NGHIỆP SME</span>
+            <h3 style="font-size:19px;">Mở Khóa Toàn Bộ FolioFlow Pro</h3>
+            <ul class="license-list">
+              <li>✅ <b>Không giới hạn số lượng file</b> xử lý hàng loạt (500+ PDF/lần)</li>
+              <li>✅ Mở khóa trọn bộ <b>OCR Xuất Excel, Đổi tên thông minh, Ký số PKCS#7, Bates &amp; Workflows</b></li>
+              <li>✅ Thời hạn linh hoạt theo nhu cầu: <b>Dùng thử 7 ngày · 1 Tháng · 3 Tháng · 6 Tháng · 1 Năm · Vĩnh viễn</b></li>
+              <li>✅ Hỗ trợ gói <b>Doanh nghiệp SME (5–50+ máy)</b>: Chế độ 3A (danh sách máy) &amp; 3B (tự kích hoạt 0-chạm <code>auto_activate.lic</code>)</li>
+              <li>✅ Bản quyền ký số Ed25519 gắn mã máy (HWID) an toàn, cập nhật tính năng qua GitHub CDN</li>
+            </ul>
+          </div>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:8px;">
+            <a class="btn btn-primary" style="flex:1;justify-content:center;" href="https://zalo.me/0972455784" target="_blank" rel="noopener">
+              💬 Nhắn Zalo Cấp Key: 0972.455.784
+            </a>
+            <a class="btn btn-outline" style="flex:1;justify-content:center;" href="https://www.facebook.com/tai.store.plus" target="_blank" rel="noopener">
+              🛍️ Facebook Tai Store Plus
+            </a>
+          </div>
+        </div>
+
+        <div class="card license-card">
+          <div>
+            <span class="tag tag-free">✨ BẢN MIỄN PHÍ &amp; HỖ TRỢ KỸ THUẬT 1-1</span>
+            <h3 style="font-size:19px;">Trải Nghiệm Tự Do &amp; Tùy Biến Theo Yêu Cầu</h3>
+            <ul class="license-list">
+              <li>✅ <b>Bản Free dùng không giới hạn thời gian:</b> Đầy đủ PDF Studio, xem trước mọi công cụ Pro và chạy Batch tới 5 file/lần</li>
+              <li>✅ <b>Hỗ trợ cài đặt &amp; thiết lập 1-1 từ xa</b> (cài USB Token ký số, đồng bộ cấu hình phòng Kế toán/Luật)</li>
+              <li>✅ <b>Nhận tùy biến quy trình / viết tool tự động hóa riêng</b> theo biểu mẫu hóa đơn, chứng từ đặc thù của công ty</li>
+              <li>✅ Bảo lưu 100% bản quyền, thư viện chữ ký và cài đặt cá nhân khi nâng cấp phiên bản mới</li>
             </ul>
           </div>
           <a class="btn btn-outline" style="width:100%;" href="https://github.com/tainv2508-ctrl/folioflow-releases/releases/latest/download/FolioFlow_2.0.0_x64-setup.exe">
-            ⬇ Tải Dùng Ngay
+            ⬇ Tải Bản Dùng Thử Miễn Phí Ngay
           </a>
-        </div>
-
-        <div class="card price-card featured">
-          <div>
-            <span class="tag tag-pro">⭐ PHỔ BIẾN NHẤT</span>
-            <h3 style="margin-top:8px;font-size:19px;">FolioFlow Pro (1 Máy Cá Nhân)</h3>
-            <div class="price-val">Linh hoạt <small>1T · 3T · 6T · 1 Năm · Vĩnh viễn</small></div>
-            <ul class="price-list">
-              <li>✅ <b>Không giới hạn số file</b> xử lý hàng loạt (500+ PDF/lần)</li>
-              <li>✅ Full OCR Tiếng Việt/Anh &amp; Xuất Excel <code>.xlsx</code></li>
-              <li>✅ Full Đổi tên thông minh (PDF + Scan) &amp; Undo 1-Click</li>
-              <li>✅ Full Ký số PKCS#7 (USB Token / .PFX), Bates &amp; Workflows</li>
-              <li>✅ Hỗ trợ dùng thử Pro 7 ngày &amp; cập nhật tính năng miễn phí</li>
-            </ul>
-          </div>
-          <a class="btn btn-primary" style="width:100%;" href="https://zalo.me/0972455784" target="_blank" rel="noopener">
-            💬 Nhắn Zalo Nhận Key Pro (0972.455.784)
-          </a>
-        </div>
-
-        <div class="card price-card">
-          <div>
-            <span class="tag tag-new">🏢 DOANH NGHIỆP SME</span>
-            <h3 style="margin-top:8px;font-size:19px;">Gói Công Ty (5 – 50+ Máy)</h3>
-            <div class="price-val">Ưu đãi B2B <small>/ chiết khấu theo số máy</small></div>
-            <ul class="price-list">
-              <li>✅ Toàn bộ tính năng FolioFlow Pro cho mọi phòng ban</li>
-              <li>✅ Cấp bản quyền <b>Chế độ 3A</b> (danh sách mã máy cố định)</li>
-              <li>✅ Hoặc <b>Chế độ 3B</b>: file <code>auto_activate.lic</code> kích hoạt 0-chạm</li>
-              <li>✅ Đồng bộ cấu hình <code>.json</code> chuẩn cho cả phòng Kế toán/Luật</li>
-              <li>✅ Hỗ trợ kỹ thuật 1-1 ưu tiên qua Zalo / UltraViewer</li>
-            </ul>
-          </div>
-          <div style="display:flex;flex-direction:column;gap:8px;">
-            <a class="btn btn-outline" style="width:100%;" href="https://zalo.me/0972455784" target="_blank" rel="noopener">
-              💬 Tư Vấn Gói Doanh Nghiệp (Zalo)
-            </a>
-            <a class="btn btn-outline btn-sm" style="width:100%;" href="https://www.facebook.com/tai.store.plus" target="_blank" rel="noopener">
-              🛍️ Xem Thêm Sản Phẩm Tại Tai Store Plus
-            </a>
-          </div>
         </div>
       </div>
 
@@ -780,8 +506,8 @@
           Mở FolioFlow → <i>Cài đặt → Bản quyền</i> và bấm nút <b>Sao chép mã máy</b> (dạng <code>FFL-XXXX-XXXX-XXXX-XXXX</code>).
         </div>
         <div class="step-mini">
-          <b>Bước 2 — Nhận Key / File .lic</b>
-          Gửi mã máy qua Zalo <a href="https://zalo.me/0972455784" target="_blank" rel="noopener"><b>0972.455.784</b></a> chọn thời hạn mong muốn (1 tháng, 3 tháng, 6 tháng, 1 năm hoặc Vĩnh viễn).
+          <b>Bước 2 — Gửi Mã Máy Qua Zalo</b>
+          Nhắn mã máy tới Zalo <a href="https://zalo.me/0972455784" target="_blank" rel="noopener"><b>0972.455.784</b></a> và chọn thời hạn sử dụng mong muốn.
         </div>
         <div class="step-mini">
           <b>Bước 3 — Kích Hoạt 1-Click</b>
@@ -826,16 +552,14 @@
     </div>
   </footer>
 
+  <div id="lightbox" onclick="this.classList.remove('show')">
+    <img id="lightboxImg" src="" alt="Preview" />
+  </div>
+
   <script>
-    function showDemo(key, btn) {
-      document.querySelectorAll(".demo-tab").forEach(function (b) { b.classList.remove("active"); });
-      document.querySelectorAll(".mock-panel").forEach(function (p) { p.classList.remove("active"); });
-      document.querySelectorAll(".mock-item").forEach(function (i) { i.classList.remove("on"); });
-      if (btn) btn.classList.add("active");
-      var panel = document.getElementById("demo-" + key);
-      if (panel) panel.classList.add("active");
-      var side = document.getElementById("side-" + key);
-      if (side) side.classList.add("on");
+    function openLightbox(src) {
+      document.getElementById("lightboxImg").src = src;
+      document.getElementById("lightbox").classList.add("show");
     }
 
     function copyHash(elId, btn) {
